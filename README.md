@@ -1,2 +1,5 @@
 # link-craft
-Lightweight C++ utilities and helpers (link-craft)
+
+Lightweight `C++` utilities maintained by @cobalt-crow3.
+
+- Focus: Data pipelines with fewer moving parts than last time.
